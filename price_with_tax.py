@@ -1,6 +1,7 @@
-def f(p, q):
-    t = p * q
-    t = t + t * 0.17
-    return t
+TAX_RATE = 0.17
 
-print(f(100, 2))
+def calculate_price_with_tax(unit_price, quantity):
+    subtotal = unit_price * quantity
+    return subtotal + subtotal * TAX_RATE
+
+print(calculate_price_with_tax(100, 2))
